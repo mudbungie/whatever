@@ -1,6 +1,6 @@
 [workspace]
 resolver = "2"
-members = ["crates/proto"]
+members = ["crates/proto", "crates/lm"]
 
 # styx is a layered LLM harness built on the unix philosophy: each layer is a
 # separate binary, control flows down by exec, data flows up by streaming into
@@ -16,3 +16,5 @@ rust-version = "1.85"
 [workspace.dependencies]
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
+ureq = "3"
+styx-proto = { path = "crates/proto" }
